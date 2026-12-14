@@ -24,7 +24,7 @@
     "@openuxkit/themes": "1.4.1",
     "@vueuse/router": "15.1.0",
     "dayjs": "1.11.23",
-    "openvue": "1.1.1",
+    "openvue": "1.2.0",
     "vue": "3.5.47",
     "vue-router": "5.4.0"
   },
